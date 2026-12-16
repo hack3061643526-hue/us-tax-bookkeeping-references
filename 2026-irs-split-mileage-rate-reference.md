@@ -1,6 +1,6 @@
 # 2026 IRS Standard Mileage Rates & Split-Year Calculation Reference (H1 / H2)
 
-> Quick reference sheet for self-employed drivers, bookkeepers, and tax developers handling the 2026 mid-year IRS mileage rate change (**IRS Announcement 2026-11 / IR-2026-29**, effective July 1, 2026).
+> Quick reference sheet for self-employed drivers, bookkeepers, and tax developers handling the 2026 mid-year IRS mileage rate change (**Notice 2026-10 / IR-2025-128** for H1, and **Announcement 2026-11 / IRB 2026-29** effective July 1, 2026 for H2).
 
 ## 1. Official Rate Table (2024 - 2026)
 

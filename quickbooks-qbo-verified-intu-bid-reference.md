@@ -4,6 +4,8 @@
 
 ## 1. Verified Active WEB-CONNECT `INTU.BID` Table (U.S. & Canada)
 
+> Note: Intuit periodically updates `fidir.txt`. Verify institution status against your current QuickBooks `fidir.txt`, or use universal fallback BID `3000` if an institution switches to Express Web Connect only.
+
 | Institution | Country | `INTU.BID` | Notes |
 | :--- | :---: | :---: | :--- |
 | **Universal Safe Fallback / Wells Fargo** | US | `3000` | Reliable fallback for banks using Express Web Connect only (e.g., BofA, Mercury, Relay, Brex, Wise, Discover, USAA, Navy Federal) |
