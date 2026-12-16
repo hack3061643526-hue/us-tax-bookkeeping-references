@@ -9,8 +9,8 @@ Public, concise technical reference sheets for U.S. self-employed drivers, bookk
 
 ## Companion Browser-Local Utilities
 
-- **IRSMileageLog** (`https://irsmileagelog.com/`) -- 100% browser-local IRS Publication 463 mileage log generator with automatic 2026 H1/H2 split-rate PDF/CSV exports (zero uploads).
-- **BankStatementLocal** (`https://bankstatementlocal.com/`) -- 100% browser-local native PDF, CSV, and Excel to QuickBooks `.qbo` / `.xlsx` / `.csv` converter with running-balance verification (zero uploads).
+- [**IRSMileageLog**](https://irsmileagelog.com/) -- 100% browser-local IRS Publication 463 mileage log generator with automatic 2026 H1/H2 split-rate PDF/CSV exports (zero uploads).
+- [**BankStatementLocal**](https://bankstatementlocal.com/) -- 100% browser-local native PDF, CSV, and Excel to QuickBooks `.qbo` / `.xlsx` / `.csv` converter with running-balance verification (zero uploads).
 
 ## Disclaimer
 
