@@ -6,6 +6,7 @@ Public, concise technical reference sheets for U.S. self-employed drivers, bookk
 
 - [2026 IRS Standard Mileage Rates & Split-Year Calculation Reference (H1 / H2)](./2026-irs-split-mileage-rate-reference.md) -- Official 2024-2026 IRS rates, July 1, 2026 mid-year split math (`72.5¢` vs `76.0¢`), IRS Publication 463 CSV schema, and Excel/Sheets auto-split formula.
 - [QuickBooks Web Connect (.QBO) Verified INTU.BID Bank Codes & OFX 1.02 Reference](./quickbooks-qbo-verified-intu-bid-reference.md) -- 24 active `WEB-CONNECT` U.S. & Canadian `INTU.BID` codes from Intuit `fidir.txt`, OFX 1.02 SGML header checklist, and 350 KB upload cap troubleshooting.
+- [BankStatementLocal (`v32`) Reproducible Multi-Bank Benchmark](./benchmarks/bankstatementlocal-v32/README.md) -- 15 downloadable synthetic US/UK bank & credit card statements (PDF/CSV + negative edge cases), deterministic balance reconciliation results, and a zero-dependency OFX 1.02 `.qbo` validator.
 
 ## Companion Browser-Local Utilities
 
